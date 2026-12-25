@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^db\.php$">
+Require all denied
+</FilesMatch>
